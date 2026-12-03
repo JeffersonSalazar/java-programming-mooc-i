@@ -9,7 +9,14 @@ public class Division {
         // should print "0.6"
 
         // division(3, 5);
+        
+        division(3, 5);
     }
 
     // implement the method here
+    public static void division (int numerator, int denominator){
+        
+        double division = (double) numerator / denominator;
+        System.out.println(division);
+    }
 }
