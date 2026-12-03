@@ -13,6 +13,48 @@ public class RepeatingBreakingAndRemembering {
         // the parts you haven't done, but you'll get points for the finished parts.
         
         Scanner scanner = new Scanner(System.in);
+        
+        System.out.println("Give numbers:");
+        
+        int sumOfNumbers = 0;
+        int numberOfNumbers = 0;
+        double average = 0;
+        int even = 0;
+        int odd = 0;
 
+        while (true){
+            int number = Integer.valueOf(scanner.nextLine());
+            if (number == -1){
+                break;
+            }
+            
+            if (number < -1 || number > -1){
+                sumOfNumbers += number;
+            }
+            
+            if (number < -1 || number > -1 ){
+                numberOfNumbers += 1;
+            }
+            
+            if (number < -1 || number > -1 ){
+                average = (double) sumOfNumbers / numberOfNumbers;
+            }
+            
+            if (number < -1 || number > -1 && number % 2 == 0){
+                even += 1;
+            }
+            
+            if (number < -1 || number > -1 && number % 2 == 1){
+                odd += 1;
+            }
+        }
+        
+        System.out.println("Thx! Bye!");
+        System.out.println("Sum: " + sumOfNumbers);
+        System.out.println("Numbers: " + numberOfNumbers);
+        System.out.println("Average: " + average);
+        System.out.println("Even: " + even);
+        System.out.println("Odd: " + odd);
+        
     }
 }
