@@ -16,6 +16,16 @@ public class OnlyTheseNumbers {
 
             numbers.add(number);
         }
+        
+        System.out.println("From where?");
+        int fromWhere = Integer.valueOf(scanner.nextLine());
+        
+        System.out.println("To where?");
+        int toWhere = Integer.valueOf(scanner.nextLine());
+        
+        for (int i = fromWhere; i <= toWhere; i++){
+            System.out.println(numbers.get(i));
+        }
 
     }
 }
