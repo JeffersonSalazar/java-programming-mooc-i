@@ -1,5 +1,4 @@
 
-
 import java.util.Scanner;
 
 public class IndexWasNotFound {
@@ -16,10 +15,22 @@ public class IndexWasNotFound {
         array[6] = 9;
         array[7] = 7;
 
-        System.out.print("Search for? ");
+        System.out.println("Search for? ");
         int searching = Integer.valueOf(scanner.nextLine());
-
+        boolean found = false;
         // Implement the search functionality here
+        for (int i = 0; i < array.length; i++) {
+            if (searching == array[i]) {
+                System.out.println(array[i] + " is at index " + i + ".");
+                found = true;
+            }
+
+        }
+        
+        if (!found) {
+            System.out.println(searching + " was not found.");
+        }
+
     }
 
 }
