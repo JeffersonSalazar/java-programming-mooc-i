@@ -7,12 +7,25 @@ public class GuestListFromAFile {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+        
 
         System.out.println("Name of the file:");
         String file = scanner.nextLine();
 
         ArrayList<String> list = new ArrayList<>();
         // implement reading the file here.
+        try (Scanner scan = new Scanner(Paths.get(file))){
+            
+            while(scan.hasNextLine()){
+                String row = scan.nextLine();
+                
+                list.add(row);
+            }
+   
+        }catch (Exception e)
+        {System.out.println("Error: " + e.getMessage());}
+        
+        
         System.out.println("");
 
         System.out.println("Enter names, an empty line quits.");
