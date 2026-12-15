@@ -22,9 +22,24 @@ public class StoringRecords {
 
     public static ArrayList<Person> readRecordsFromFile(String file) {
         ArrayList<Person> persons = new ArrayList<>();
-
         // Write here the code for reading from file
         // and printing the read records
+        try ( Scanner scanner = new Scanner(Paths.get(file));) {
+            while (scanner.hasNextLine()) {
+                String row = scanner.nextLine();
+
+                String[] pieces = row.split(",");
+                String name = pieces[0];
+                int age = Integer.valueOf(pieces[1]);
+
+                Person newPerson = new Person(name, age);
+                persons.add(newPerson);
+            }
+
+        } catch (Exception e) {
+            System.out.println("Error: " + e.getMessage());
+        }
+
         return persons;
 
     }
