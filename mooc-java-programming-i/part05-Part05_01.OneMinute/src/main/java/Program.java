@@ -12,11 +12,6 @@ public class Program {
             System.out.println(timer);
             timer.advance();
 
-            try {
-                Thread.sleep(10);
-            } catch (Exception e) {
-
-            }
         }
     }
 }
