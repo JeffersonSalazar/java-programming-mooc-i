@@ -7,6 +7,10 @@ public class NullPointerExceptionProgram {
         // Implement a program, or modify a program so, that it causes 
         // the NullPointerException -error
 
+        Person mario = new Person("Mario", 20);
+        mario = null;
+        mario.growOlder();
+
         ArrayList<String> lines = new ArrayList<>();
         lines.add("Never has a man influenced physics so profoundly as Niels Bohr in the early 1900's");
         lines.add("Going back to this time period, little was known about atomic structure; Bohr set out");
