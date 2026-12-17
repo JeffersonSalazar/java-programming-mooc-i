@@ -17,4 +17,8 @@ public class Pet {
         return breed;
     }
 
+    public String toString() {
+        return getName() + "(" + getBreed() + ")";
+    }
+
 }

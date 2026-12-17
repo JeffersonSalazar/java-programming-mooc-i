@@ -24,7 +24,7 @@ public class Person {
     
     @Override
     public String toString (){
-        return this.name + " is " + this.age + " years old";
+        return this.name + " is " + this.age + "years old";
     }
     
 }
