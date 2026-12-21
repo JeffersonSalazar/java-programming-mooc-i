@@ -15,6 +15,9 @@ public class UserInterface {
         readPoints();
         System.out.println("");
         printGradeDistribution();
+        printAverageOfPoints();
+        printAverageOfGrades();
+
     }
 
     public void readPoints() {
@@ -46,7 +49,7 @@ public class UserInterface {
 
             grade = grade - 1;
         }
-        
+
     }
 
     public static void printsStars(int stars) {
@@ -54,5 +57,13 @@ public class UserInterface {
             System.out.print("*");
             stars--;
         }
+    }
+
+    public void printAverageOfPoints() {
+        System.out.println("The average of points: " + this.register.averageOfPoints());
+    }
+
+    public void printAverageOfGrades() {
+        System.out.println("The average of grades: " + this.register.averageOfGrades());
     }
 }

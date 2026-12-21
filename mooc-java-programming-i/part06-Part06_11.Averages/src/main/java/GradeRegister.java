@@ -4,13 +4,16 @@ import java.util.ArrayList;
 public class GradeRegister {
 
     private ArrayList<Integer> grades;
+    private ArrayList<Integer> points;
 
     public GradeRegister() {
         this.grades = new ArrayList<>();
+        this.points = new ArrayList<>();
     }
 
     public void addGradeBasedOnPoints(int points) {
         this.grades.add(pointsToGrade(points));
+        this.points.add(points);
     }
 
     public int numberOfGrades(int grade) {
@@ -42,5 +45,36 @@ public class GradeRegister {
         }
 
         return grade;
+    }
+
+    public double averageOfGrades() {
+
+        double average = 0;
+        double sum = 0;
+        if (this.grades.isEmpty()) {
+            return -1;
+        } else {
+            for (int i = 0; i < this.grades.size(); i++) {
+                sum += this.grades.get(i);
+                average = sum / this.grades.size();
+            }
+        }
+
+        return average;
+    }
+
+    public double averageOfPoints() {
+        double average = 0;
+        double sum = 0;
+
+        if (this.points.isEmpty()) {
+            return -1;
+        } else {
+            for (int i = 0; i < this.points.size(); i++) {
+                sum += this.points.get(i);
+                average = sum / this.points.size();
+            }
+        }
+        return average;
     }
 }
